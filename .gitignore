@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Build output
+build/
+dist/
+server.js
+.vite/
+
+# Test / coverage
+coverage/
+
+# Environment & local secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# SQLite databases (created automatically on first run)
+*.db
+*.db-shm
+*.db-wal
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

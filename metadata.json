@@ -1,0 +1,6 @@
+{
+  "name": "AquaMonitor",
+  "description": "Intelligent IoT Aquarium Monitoring System with real-time telemetry, MQTT integration, threshold alerts, and historical analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

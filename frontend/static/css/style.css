@@ -1,0 +1,14 @@
+body {
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.card {
+  border-color: #e2e8f0;
+  border-radius: 0.75rem;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
